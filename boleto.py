@@ -2,7 +2,7 @@
     Autores: Glauber Almeida B. - Luis Henrique Nunes C. P.
     Turma: 2ºA DS               Data: 04/09/2025
 
-    Pegue a Data de nascimento de um boleto e fale quantos dias falta para vencer
+    Pegue a Data de vencimento de um boleto e fale quantos dias falta para vencer
 
 '''
 
